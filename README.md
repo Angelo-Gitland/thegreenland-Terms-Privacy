@@ -1,1 +1,0 @@
-# thegreenland-Terms-Privacy
